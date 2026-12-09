@@ -11,7 +11,7 @@
           <span class="text-base font-medium text-gray-500">/mo</span>
         </p>
         <p class="mt-4 text-sm text-gray-500">For personal use only by one individual.</p>
-        <a href="https://subscribe.openfaas.com/buy/fc4e1389-23f1-4f27-98c8-0c03068f0060?enabled=44473" class="mt-6 block border border-gray-800 rounded-md bg-gray-800 w-full py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Personal</a>
+        <a href="{{ site.polar_checkout.personal }}" class="mt-6 block border border-gray-800 rounded-md bg-gray-800 w-full py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Personal</a>
       </div>
 
       <table class="mt-8 w-full">
@@ -220,7 +220,7 @@
       </table>
 
       <div class="border-t border-gray-200 px-4 pt-5">
-        <a href="https://subscribe.openfaas.com/buy/fc4e1389-23f1-4f27-98c8-0c03068f0060" class="block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Personal</a>
+        <a href="{{ site.polar_checkout.personal }}" class="block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Personal</a>
       </div>
 
       <div class="px-4 mt-16">
@@ -230,7 +230,7 @@
           <span class="text-base font-medium text-gray-500">/mo</span>
         </p>
         <p class="mt-4 text-sm text-gray-500">For use at work, in teams, and shared environments.</p>
-        <button class="checkout-button mt-6 block border border-gray-800 rounded-md bg-gray-800 w-full py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Commercial</button>
+        <a href="{{ site.polar_checkout.commercial }}" class="mt-6 block border border-gray-800 rounded-md bg-gray-800 w-full py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Commercial</a>
       </div>
 
       <table class="mt-8 w-full">
@@ -437,7 +437,7 @@
       </table>
 
       <div class="border-t border-gray-200 px-4 pt-5">
-        <button class="checkout-button block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Commercial</button>
+        <a href="{{ site.polar_checkout.commercial }}" class="block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Commercial</a>
       </div>
 
       <div class="px-4 mt-16">
@@ -447,7 +447,7 @@
           <span class="text-base font-medium text-gray-500">/mo</span>
         </p>
         <p class="mt-4 text-sm text-gray-500">For service providers and managed access to customer services.</p>
-        <button class="uplink-checkout-button mt-6 block border border-gray-800 rounded-md bg-gray-800 w-full py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Uplink</button>
+        <a href="{{ site.polar_checkout.uplink }}" class="mt-6 block border border-gray-800 rounded-md bg-gray-800 w-full py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Uplink</a>
       </div>
 
       <table class="mt-8 w-full">
@@ -661,7 +661,7 @@
       </table>
 
       <div class="border-t border-gray-200 px-4 pt-5">
-        <button class="uplink-checkout-button block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Uplink</button>
+        <a href="{{ site.polar_checkout.uplink }}" class="block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Uplink</a>
       </div>
     </div>
 
@@ -699,7 +699,7 @@
                   <span class="text-base font-medium text-gray-500">/mo</span>
                 </p>
                 <p class="mt-4 mb-16 text-sm text-gray-500">For personal use only by one individual.</p>
-                <a href="https://subscribe.openfaas.com/buy/fc4e1389-23f1-4f27-98c8-0c03068f0060" class="absolute bottom-0 flex-grow block w-full bg-gray-800 border border-gray-800 rounded-md 5 py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Personal</a>
+                <a href="{{ site.polar_checkout.personal }}" class="absolute bottom-0 flex-grow block w-full bg-gray-800 border border-gray-800 rounded-md 5 py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Personal</a>
               </div>
             </td>
 
@@ -710,7 +710,7 @@
                   <span class="text-base font-medium text-gray-500">/mo</span>
                 </p>
                 <p class="mt-4 mb-16 text-sm text-gray-500">For use at work, in teams, and shared environments.</p>
-                <button class="checkout-button absolute bottom-0 flex-grow block w-full bg-gray-800 border border-gray-800 rounded-md 5 py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Commercial</button>
+                <a href="{{ site.polar_checkout.commercial }}" class="absolute bottom-0 flex-grow block w-full bg-gray-800 border border-gray-800 rounded-md 5 py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Commercial</a>
 
               </div>
             </td>
@@ -722,7 +722,7 @@
                   <span class="text-base font-medium text-gray-500">/mo</span>
                 </p>
                 <p class="mt-4 mb-16 text-sm text-gray-500">For service providers and managed access to customer services.</p>
-                <button class="uplink-checkout-button absolute bottom-0 flex-grow block w-full bg-gray-800 border border-gray-800 rounded-md 5 py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Uplink</button>
+                <a href="{{ site.polar_checkout.uplink }}" class="absolute bottom-0 flex-grow block w-full bg-gray-800 border border-gray-800 rounded-md 5 py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Uplink</a>
               </div>
             </td>
           </tr>
@@ -1123,15 +1123,15 @@
             <th class="sr-only" scope="row">Choose your plan</th>
 
             <td class="pt-5 px-6">
-              <a href="https://subscribe.openfaas.com/buy/fc4e1389-23f1-4f27-98c8-0c03068f0060" class="block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Personal</a>
+              <a href="{{ site.polar_checkout.personal }}" class="block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Personal</a>
             </td>
 
             <td class="pt-5 px-6">
-              <button class="checkout-button block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Commercial</button>
+              <a href="{{ site.polar_checkout.commercial }}" class="block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Commercial</a>
             </td>
 
             <td class="pt-5 px-6">
-              <button class="uplink-checkout-button block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Uplink</button>
+              <a href="{{ site.polar_checkout.uplink }}" class="block w-full bg-gray-800 border border-gray-800 rounded-md py-2 text-sm font-semibold text-white text-center hover:bg-gray-900">Buy Uplink</a>
             </td>
           </tr>
         </tfoot>
