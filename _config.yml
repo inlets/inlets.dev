@@ -44,6 +44,11 @@ google_analytics: G-8Y4J12YZ52
 # Used for Sitemap.xml and your RSS feed
 url: https://inlets.dev
 
+polar_checkout:
+  personal: https://buy.polar.sh/polar_cl_2b1QD7ukC44Adl7w8cxfvpqCjnad1bgBTcmV31yH9Mj
+  commercial: https://buy.polar.sh/polar_cl_pszDfnCC3NMyrEx3jH6A75bSiHNVXFcLZBGls1gbZjg
+  uplink: https://buy.polar.sh/polar_cl_ivIom9kZob3tk4SSAOtTinIgEkoc04ybktVFS0duEQa
+
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)
 # and NOT your User repository (http://yourusername.github.io)
