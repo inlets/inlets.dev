@@ -4,6 +4,8 @@ title: "Inlets subscriptions are moving to Polar"
 description: "Inlets billing is moving from Lemon Squeezy to Polar, and existing Inlets Pro and Inlets Uplink installations will need an update."
 author: Han Verstraete
 author_img: welteki
+image: /images/2026-12-polar-migration/background.png
+image_alt: Inlets subscriptions are moving from Lemon Squeezy to Polar.
 tags: inlets billing polar
 category: release
 date: 2026-12-15
@@ -122,6 +124,28 @@ A later Helm upgrade may overwrite this patch. Check both versions before upgrad
 Existing Uplink clients remain compatible and will reconnect automatically once the tunnel servers have been updated.
 
 To ensure clients support all available features, we recommend updating them as well to match the `inlets-pro` version running on your tunnel servers.
+
+## Frequently asked questions
+
+**Why are Inlets subscriptions moving to Polar?**
+
+We're moving Inlets billing to Polar because Lemon Squeezy is winding down and will stop processing payments on 31 March 2027. The move changes how Inlets validates licenses, which is why existing installations need an update.
+
+**Do I need to sign up again or replace my license key?**
+
+In most cases, your subscription will move to Polar automatically and you can keep using your existing license key. We'll email you if you need to re-enter your payment details or replace your key.
+
+**When should I update my installation?**
+
+Update as soon as possible, ahead of the Lemon Squeezy shutdown on 31 March 2027. Older versions won't be able to validate your license after the shutdown.
+
+**Do I need to update both ends of each tunnel?**
+
+For [Inlets Pro](#update-inlets-pro), update every server and client to `0.12.3` or later. For [Inlets Uplink](#update-inlets-uplink), updating the operator also updates the servers it manages. Existing Uplink clients can reconnect without an update, but we recommend running the same version of `inlets-pro` on clients and servers.
+
+**Will the update interrupt active connections?**
+
+Yes. Restarting a tunnel process breaks active connections, so schedule the update for a quiet period. Uplink clients will reconnect automatically once the servers are back online.
 
 ## Support
 
