@@ -4,6 +4,8 @@ title: "Inlets subscriptions are moving to Polar"
 description: "Inlets billing is moving from Lemon Squeezy to Polar, and existing Inlets Pro and Inlets Uplink installations will need an update."
 author: Han Verstraete
 author_img: welteki
+image: /images/2026-12-polar-migration/background.png
+image_alt: Inlets subscriptions are moving from Lemon Squeezy to Polar.
 tags: inlets billing polar
 category: release
 date: 2026-12-15
